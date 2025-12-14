@@ -1,0 +1,16 @@
+timestamp,question,answer,similarity
+2025-11-30T11:47:14.778845Z,which is the most famous type in audi cars ?,"The Audi A4 is one of the most famous models, known for its balance of luxury and performance.",0.4942
+2025-11-30T11:47:28.571363Z,what is mercedes ?,"Mercedes-Benz is a German luxury automobile manufacturer known for its high-quality, performance-oriented vehicles.",0.3959
+2025-11-30T11:47:35.713321Z,bmw ?,"Yes, we offer a wide selection of BMW models. What specific model or feature are you interested in?",0.4560
+2025-11-30T11:50:04.724997Z,audi or bmw ?,"Both are excellent choices. Audi is known for its refined design and advanced technology, while BMW offers a sportier driving experience. Which aspect is most important to you?",0.4123
+2025-11-30T11:52:19.352687Z,what is the most famous type in audi cars ?,"The most famous Audi car type is the Audi A4, known for its luxury, performance, and reliability. Another iconic model is the Audi Quattro, celebrated for its pioneering all-wheel-drive technology.",0.4290
+2025-11-30T11:52:28.816341Z,what is the most famous type in audi cars,"The most famous Audi car type is the Audi A4, known for its balance of performance, luxury, and reliability.",0.3440
+2025-11-30T11:53:36.724585Z,what is best type of car for tunisian roads ?,"For Tunisian roads, a compact SUV like the Dacia Duster or a reliable sedan such as the Toyota Corolla are excellent choices due to their versatility and durability.",0.3982
+2025-11-30T11:53:50.065704Z,for france ?,We have a variety of vehicles available in France. What type of car are you interested in?,0.2117
+2025-11-30T11:54:03.665412Z,for germany ?,"The automotive market in Germany is highly competitive, with a strong focus on premium brands, electric vehicles, and advanced technology. Would you like information on specific brands, models, or market trends?",0.2767
+2025-11-30T12:02:53.003837Z,ok im aziz can you help to get some informations about cars field ?,"Of course, Aziz. What specific information about cars are you looking for?",0.3940
+2025-11-30T12:03:11.080118Z,which is best audi or bmw ?,"Both Audi and BMW are excellent brands, but the ""best"" depends on your preferences. Audi offers refined interiors and Quattro all-wheel drive, while BMW is known for sporty handling and dynamic performance. Would you like a comparison based on specific models or features?",0.4874
+2025-11-30T12:05:08.322856Z,audi or bmw ?,"Both are excellent choices. Audi offers a more refined, understated luxury, while BMW is known for sporty performance. Which aspect is more important to you?",0.4835
+2025-11-30T12:10:20.903899Z,audi or bmw ?,"Both are excellent choices. Audi offers refined interiors and Quattro all-wheel drive, while BMW is known for sporty handling and powerful engines. Which aspect is most important to you?",0.4835
+2025-11-30T12:14:33.907107Z,which is best mercedes or lambo ?,"The best choice depends on your priorities. Mercedes offers luxury and reliability, while Lamborghini provides high performance and exclusivity. May I ask what you prioritize in a vehicle?",0.4566
+2025-11-30T12:14:46.045483Z,which is best mercedes or audi ?,"Both are excellent, but the best choice depends on your preferences. Mercedes offers classic luxury, while Audi provides sporty performance and advanced tech.",0.4851

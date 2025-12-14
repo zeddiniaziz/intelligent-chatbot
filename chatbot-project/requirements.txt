@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+nltk
+sentence-transformers>=2.2.0
+streamlit
+openai
+requests
+uvicorn
+fastapi
+python-multipart
+joblib
+faiss-cpu
